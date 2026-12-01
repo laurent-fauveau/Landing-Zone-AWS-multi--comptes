@@ -10,3 +10,10 @@ carte bancaire. Vous prouvez les mêmes compétences d'architecture et de
 _1
 conformité qu'en conditions réelles, et vous chiffrez sur le papier ce que
 coûterait la même Landing Zone sur AWS.
+<p align="center">
+  <img src="architecture-landing-zone.png" alt="Cloud Landing Zone Architecture — Windows Server 2025 & Debian MiniStack" width="100%">
+</p>
+
+# Cloud Landing Zone — Provisionnement IaC & Conformité CIS
+
+> Orchestration multi-OS (**Windows Server 2025** $\leftrightarrow$ **Debian / MiniStack** via tunnel SSH), déploiement **Terraform**, contrôle de conformité **CIS** (**Checkov** & **Trivy**) et traçabilité d'audit **S3 / Organizations**.
